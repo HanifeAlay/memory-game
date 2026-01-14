@@ -1,0 +1,45 @@
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: 16px;
+}
+
+.modal-box {
+  width: min(420px, 92vw);
+  border-radius: 18px;
+  padding: 18px 18px 16px;
+
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(12px);
+
+  text-align: center;
+  color: #fff;
+}
+
+.modal-title {
+  margin: 0 0 10px;
+  font-size: 24px;
+  font-weight: 900;
+  text-shadow: 0 10px 18px rgba(0,0,0,0.25);
+}
+
+.modal-subtitle {
+  margin: 0 0 14px;
+  opacity: 0.95;
+}
+
+.modal-btn {
+  border: none;
+  cursor: pointer;
+  padding: 10px 14px;
+  border-radius: 12px;
+
+  font-weight: 700;
+}

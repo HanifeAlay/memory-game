@@ -1,0 +1,29 @@
+.score {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+
+  min-width: 140px;
+  padding: 12px 14px;
+  border-radius: 14px;
+
+  background: rgba(255, 255, 255, 0.20);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.20);
+
+  /* cam/tahta üstü hissi */
+  backdrop-filter: blur(10px);
+  color: #fff;
+}
+
+.score-label {
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  opacity: 0.9;
+}
+
+.score-value {
+  font-size: 22px;
+  font-weight: 800;
+}

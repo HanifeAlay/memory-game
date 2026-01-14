@@ -1,0 +1,66 @@
+# 🧠 Redux Memory Game (Hafıza Oyunu)
+
+Bu proje, **Patika.dev Frontend Developer – React & Redux** eğitimi kapsamında geliştirilmiş bir **hafıza oyunu** uygulamasıdır.
+
+Amaç; 5x5 oyun tahtasında rastgele dağıtılmış kart çiftlerini eşleştirerek oyunu kazanmaktır.
+
+---
+
+## 🎯 Oyun Kuralları
+
+- Oyun 5x5 (25 kart) bir tahta üzerinde oynanır.
+- Kartlar rastgele karıştırılır.
+- Aynı anda en fazla **iki kart** açılabilir.
+- Açılan iki kart:
+  - **Aynıysa** → Kartlar açık kalır, **+50 puan**
+  - **Farklıysa** → 1 saniye sonra kapanır, **-10 puan**
+- Belirlenen yanlış hakkı dolarsa **Game Over** olur.
+- Tüm kartlar eşleştiğinde **Tebrikler!** ekranı gösterilir.
+- Oyun sonunda **Yeniden Oyna** butonu ile oyun sıfırlanabilir.
+
+---
+
+## ✨ Özellikler
+
+- ✅ Redux Toolkit ile global state yönetimi
+- ✅ Rastgele kart dağıtımı (shuffle)
+- ✅ Skor sistemi
+- ✅ Yanlış deneme limiti (Game Over)
+- ✅ Kazanma ve kaybetme durumları
+- ✅ Modal (popup) ile oyun sonucu gösterimi
+- ✅ Joker kart (tek başına eşleşir)
+- ✅ Temiz ve anlaşılır component yapısı
+
+---
+
+## 🛠 Kullanılan Teknolojiler
+
+- React (Vite)
+- Redux Toolkit
+- React Redux
+- JavaScript (ES6+)
+- CSS (Component bazlı stillendirme)
+
+---
+ ## 📋 Proje Yapısı
+src/
+├── components/
+│   ├── Board.jsx
+│   ├── Card.jsx
+│   ├── Score.jsx
+│   └── GameStatus.jsx
+├── redux/
+│   ├── store.js
+│   └── gameSlice.js
+├── style/
+│   └── *.css
+
+---
+
+## ▶️ Kurulum ve Çalıştırma
+
+Projeyi klonladıktan sonra aşağıdaki adımları izleyin:
+
+```bash
+npm install
+npm run dev

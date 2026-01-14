@@ -1,0 +1,22 @@
+.cards {
+  width: 110px;
+  height: 110px;
+  background: #f3f3f3;
+  border: 1px solid #ddd;
+  border-radius: 14px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 40px;
+  cursor: pointer;
+  user-select: none;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+   transition: transform 120ms ease, box-shadow 120ms ease;
+}
+
+.cards:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.18);
+}

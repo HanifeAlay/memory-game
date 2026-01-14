@@ -1,0 +1,49 @@
+.board {
+    display: grid;
+    grid-template-columns: repeat(5, 110px);
+    gap: 16px;
+    justify-content: center;
+    margin-top: 24px;
+}
+.board-container {
+  width: min(700px, 94vw);
+  margin: 28px auto;
+  padding: 18px;
+  border-radius: 18px;
+
+  /* Tahta üstünde duran panel */
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.20);
+  box-shadow: 0 22px 60px rgba(0,0,0,0.25);
+  backdrop-filter: blur(10px);
+}
+
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+.titles {
+  color: #fff;
+}
+
+.game-title {
+  margin: 0;
+  font-size: 34px;
+  font-weight: 900;
+  letter-spacing: 0.6px;
+
+  /* hafif yazı efekti */
+  text-shadow: 0 6px 18px rgba(0,0,0,0.35);
+}
+
+.game-subtitle {
+  margin: 6px 0 0;
+  font-size: 14px;
+  letter-spacing: 1px;
+  opacity: 0.9;
+  text-transform: uppercase;
+}
